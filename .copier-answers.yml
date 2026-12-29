@@ -1,7 +1,8 @@
 # Changes here will be overwritten by Copier
-_commit: 5d84821
+_commit: 5970fc1
 _src_path: gh:audivir/copier-template
 description: Static build of tree, the directory listing command
+forge: github
 github_org: zshsetup
 project_name: tree-static
 project_slug: tree_static
